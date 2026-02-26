@@ -30,8 +30,14 @@ async function fetchWebsiteData(url: string): Promise<ResponseData> {
   }
 }
 
+// Say hello
+function sayHello(): void {
+  logger.info('Hello from logger-error-demo!');
+}
+
 // Example usage
 async function main() {
+  sayHello();
   const websites = [
     'https://www.example.com',
     'https://www.google.com',
