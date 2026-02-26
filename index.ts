@@ -32,6 +32,8 @@ async function fetchWebsiteData(url: string): Promise<ResponseData> {
 
 // Example usage
 async function main() {
+  logger.info('Hi!');
+
   const websites = [
     'https://www.example.com',
     'https://www.google.com',
